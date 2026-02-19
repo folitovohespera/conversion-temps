@@ -1,0 +1,17 @@
+#include <stdio.h>
+#include <stdlib.h>
+#define S 3600
+#define M 60
+int main ()
+{
+    int duree;
+    printf("veuillez entrez la duree en seconde");
+    scanf("%d", &duree);
+    // conversion en heure, minute, et seconde
+    int heure = duree / S;
+    int minute = (duree % S) / M;
+    int seconde = (duree % S) % M;
+    printf("on a le format suivant\n : heure = %d\n", heure);
+    printf("minute = %d\n", minute);
+    printf("seconde = %d\n", seconde);
+}
